@@ -93,6 +93,9 @@ ColumnLayout {
 				anchors.centerIn: parent
 				visible: panel.moonStyle === 'emoji'
 				textFormat: Text.PlainText
+				// fontconfig's emoji font: Qt's own fallback can pick an SVG-in-OpenType one (Twemoji,
+				// EmojiOne) that FreeType can't draw, so nothing shows.
+				font.family: "emoji"
 				font.pointSize: -1
 				font.pixelSize: Math.round(parent.height * 0.85)
 				// The 8 emoji by the glyph's age (0..27), so the main phases show on their own day.
