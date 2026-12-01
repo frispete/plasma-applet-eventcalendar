@@ -16,6 +16,7 @@ ColumnLayout {
 
 	property var days: [] // Daily items (WeatherApi.js)
 	property bool largeIcons: false
+	property real availableHeight: Infinity // The room it has: the plot shrinks to it, down to minPlotHeight
 
 	readonly property string units: plasmoid.configuration.weatherUnits
 	readonly property var metrics: ForecastChart.dayMetrics(days)
@@ -29,9 +30,14 @@ ColumnLayout {
 	readonly property real tempHigh: shown.reduce(function(max, day) { return Math.max(max, day.temp.max) }, -Infinity)
 	readonly property real tempLow: shown.reduce(function(min, day) { return Math.min(min, day.temp.min) }, Infinity)
 	readonly property color barColor: Kirigami.Theme.linkColor
-	readonly property real plotHeight: Kirigami.Units.gridUnit * 8
 	readonly property real labelHeight: Math.ceil(fontMetrics.height)
 	readonly property real iconSize: largeIcons ? Kirigami.Units.iconSizes.medium : Kirigami.Units.iconSizes.smallMedium
+	// All but the plot: the menu's row, and under the bars the value, the icon and the day.
+	readonly property real fixedHeight: (metrics.length > 1 ? metricButton.implicitHeight + spacing : 0)
+		+ 2 * labelHeight + iconSize + 3 * Kirigami.Units.smallSpacing
+	readonly property real minPlotHeight: Kirigami.Units.gridUnit * 4
+	readonly property real minimumHeight: fixedHeight + minPlotHeight
+	readonly property real plotHeight: Math.max(minPlotHeight, Math.min(Kirigami.Units.gridUnit * 8, availableHeight - fixedHeight))
 
 	spacing: Kirigami.Units.smallSpacing
 

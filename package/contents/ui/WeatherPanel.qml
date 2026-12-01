@@ -891,9 +891,9 @@ ColumnLayout {
 		var room = maxHeight - heightBesideDays + nextDaysList.spacing
 		return Math.max(1, Math.min(nextDays.length, Math.floor(room / nextDaysRowStep)))
 	}
-	// Where they fit: their height is the same for any number of days (no loop).
+	// Where they fit, their plot shrunk to the room (their smallest height doesn't depend on it: no loop).
 	readonly property bool forecastFancy: nextDaysWanted && plasmoid.configuration.weatherForecastStyle === 'fancy'
-		&& maxHeight - heightBesideDays >= forecastColumns.implicitHeight
+		&& maxHeight - heightBesideDays >= forecastColumns.minimumHeight
 	SectionDivider {
 		visible: panel.nextDaysWanted
 	}
@@ -909,6 +909,7 @@ ColumnLayout {
 			Layout.fillWidth: true
 			days: visible ? panel.nextDays : []
 			largeIcons: panel.largeIcons
+			availableHeight: panel.maxHeight - panel.heightBesideDays
 		}
 		Repeater {
 			model: panel.nextDaysWanted && !panel.forecastFancy ? panel.nextDays.slice(0, panel.nextDaysShown) : []

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: eventcalendar\n"
 "Report-Msgid-Bugs-To: https://github.com/divinae/plasma-applet-"
 "eventcalendar\n"
-"POT-Creation-Date: 2026-12-01 17:26+0100\n"
+"POT-Creation-Date: 2026-12-01 17:32+0100\n"
 "PO-Revision-Date: 2022-10-25 17:15+0900\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -2278,8 +2278,8 @@ msgid "None"
 msgstr "없음"
 
 #: ../contents/ui/config/ConfigWeather.qml
-msgid "Forecast"
-msgstr "예보"
+msgid "Chart"
+msgstr "차트"
 
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Simple"
@@ -2288,10 +2288,6 @@ msgstr "간단"
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Fancy"
 msgstr "화려"
-
-#: ../contents/ui/config/ConfigWeather.qml
-msgid "Chart"
-msgstr "차트"
 
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Hours shown"
@@ -2320,6 +2316,10 @@ msgstr "강수량"
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "The total under the chart, the amounts at the heaviest hours"
 msgstr "차트 아래에 합계, 비가 가장 많이 오는 시간에 양 표시"
+
+#: ../contents/ui/config/ConfigWeather.qml
+msgid "Forecast"
+msgstr "예보"
 
 #: ../contents/ui/config/GoogleLoginManager.qml
 msgid "Not signed in to this Google account. Sign in again."

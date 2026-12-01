@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: eventcalendar\n"
 "Report-Msgid-Bugs-To: https://github.com/divinae/plasma-applet-"
 "eventcalendar\n"
-"POT-Creation-Date: 2026-12-01 17:26+0100\n"
+"POT-Creation-Date: 2026-12-01 17:32+0100\n"
 "PO-Revision-Date: 2019-05-04 00:48-0400\n"
 "Last-Translator: Chris Darnell <chris@cedeel.com>\n"
 "Language-Team: Chris Darnell <chris@cedeel.com>\n"
@@ -2307,8 +2307,8 @@ msgid "None"
 msgstr "Ingen"
 
 #: ../contents/ui/config/ConfigWeather.qml
-msgid "Forecast"
-msgstr "Prognose"
+msgid "Chart"
+msgstr "Diagram"
 
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Simple"
@@ -2317,10 +2317,6 @@ msgstr "Simpelt"
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Fancy"
 msgstr "Avanceret"
-
-#: ../contents/ui/config/ConfigWeather.qml
-msgid "Chart"
-msgstr "Diagram"
 
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Hours shown"
@@ -2349,6 +2345,10 @@ msgstr "Regnmængder"
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "The total under the chart, the amounts at the heaviest hours"
 msgstr "Summen under diagrammet, mængderne i de mest regnfulde timer"
+
+#: ../contents/ui/config/ConfigWeather.qml
+msgid "Forecast"
+msgstr "Prognose"
 
 #: ../contents/ui/config/GoogleLoginManager.qml
 msgid "Not signed in to this Google account. Sign in again."

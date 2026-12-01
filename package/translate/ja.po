@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: eventcalendar\n"
 "Report-Msgid-Bugs-To: https://github.com/divinae/plasma-applet-eventcalendar\n"
-"POT-Creation-Date: 2026-12-01 17:26+0100\n"
+"POT-Creation-Date: 2026-12-01 17:32+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: yamato kobayashi <Kb_yamato@protonmail.com>\n"
 "Language-Team: \n"
@@ -1911,8 +1911,8 @@ msgid "None"
 msgstr "なし"
 
 #: ../contents/ui/config/ConfigWeather.qml
-msgid "Forecast"
-msgstr "予報"
+msgid "Chart"
+msgstr "グラフ"
 
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Simple"
@@ -1921,10 +1921,6 @@ msgstr "シンプル"
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Fancy"
 msgstr "リッチ"
-
-#: ../contents/ui/config/ConfigWeather.qml
-msgid "Chart"
-msgstr "グラフ"
 
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Hours shown"
@@ -1953,6 +1949,10 @@ msgstr "降水量"
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "The total under the chart, the amounts at the heaviest hours"
 msgstr "グラフの下に合計、雨の多い時間に量を表示"
+
+#: ../contents/ui/config/ConfigWeather.qml
+msgid "Forecast"
+msgstr "予報"
 
 #: ../contents/ui/config/GoogleLoginManager.qml
 msgid "Not signed in to this Google account. Sign in again."

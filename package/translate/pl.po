@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: eventcalendar\n"
 "Report-Msgid-Bugs-To: https://github.com/divinae/plasma-applet-eventcalendar\n"
-"POT-Creation-Date: 2026-12-01 17:26+0100\n"
+"POT-Creation-Date: 2026-12-01 17:32+0100\n"
 "PO-Revision-Date: 2018-09-03 HO:MI+ZONE\n"
 "Last-Translator: Jakub Starzyk <jstarzyk98@gmail.com>\n"
 "Language-Team: Jakub Starzyk <jstarzyk98@gmail.com>\n"
@@ -1928,8 +1928,8 @@ msgid "None"
 msgstr "Brak"
 
 #: ../contents/ui/config/ConfigWeather.qml
-msgid "Forecast"
-msgstr "Prognoza"
+msgid "Chart"
+msgstr "Wykres"
 
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Simple"
@@ -1938,10 +1938,6 @@ msgstr "Prosty"
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Fancy"
 msgstr "Rozbudowany"
-
-#: ../contents/ui/config/ConfigWeather.qml
-msgid "Chart"
-msgstr "Wykres"
 
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Hours shown"
@@ -1970,6 +1966,10 @@ msgstr "Ilość opadów"
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "The total under the chart, the amounts at the heaviest hours"
 msgstr "Suma pod wykresem, ilości przy godzinach z największymi opadami"
+
+#: ../contents/ui/config/ConfigWeather.qml
+msgid "Forecast"
+msgstr "Prognoza"
 
 #: ../contents/ui/config/GoogleLoginManager.qml
 msgid "Not signed in to this Google account. Sign in again."

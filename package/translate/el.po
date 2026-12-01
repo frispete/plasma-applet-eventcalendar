@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: eventcalendar\n"
 "Report-Msgid-Bugs-To: https://github.com/divinae/plasma-applet-"
 "eventcalendar\n"
-"POT-Creation-Date: 2026-12-01 17:26+0100\n"
+"POT-Creation-Date: 2026-12-01 17:32+0100\n"
 "PO-Revision-Date: 2018-06-07 01:37+0300\n"
 "Last-Translator: Chris P <skylin@protonmail.com>\n"
 "Language-Team: Chris P <skylin@protonmail.com>\n"
@@ -2360,8 +2360,8 @@ msgid "None"
 msgstr "Κανένα"
 
 #: ../contents/ui/config/ConfigWeather.qml
-msgid "Forecast"
-msgstr "Πρόγνωση"
+msgid "Chart"
+msgstr "Διάγραμμα"
 
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Simple"
@@ -2370,10 +2370,6 @@ msgstr "Απλό"
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Fancy"
 msgstr "Περίτεχνο"
-
-#: ../contents/ui/config/ConfigWeather.qml
-msgid "Chart"
-msgstr "Διάγραμμα"
 
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "Hours shown"
@@ -2402,6 +2398,10 @@ msgstr "Ποσότητες βροχής"
 #: ../contents/ui/config/ConfigWeather.qml
 msgid "The total under the chart, the amounts at the heaviest hours"
 msgstr "Το σύνολο κάτω από το γράφημα, οι ποσότητες στις πιο βροχερές ώρες"
+
+#: ../contents/ui/config/ConfigWeather.qml
+msgid "Forecast"
+msgstr "Πρόγνωση"
 
 #: ../contents/ui/config/GoogleLoginManager.qml
 msgid "Not signed in to this Google account. Sign in again."
