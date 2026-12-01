@@ -906,9 +906,9 @@ ColumnLayout {
 			}
 		}
 	}
-	// Where they fit, their plot shrunk to the room (their smallest height doesn't depend on it: no loop).
+	// Where they fit (the settled room too: the columns or the rows), their plot shrunk to the room.
 	readonly property bool forecastFancy: nextDaysWanted && plasmoid.configuration.weatherForecastStyle === 'fancy'
-		&& maxHeight - heightBesideDays >= forecastColumns.minimumHeight
+		&& forecastRoom >= forecastColumns.minimumHeight
 	SectionDivider {
 		visible: panel.nextDaysWanted
 	}
