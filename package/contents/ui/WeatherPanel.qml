@@ -891,6 +891,21 @@ ColumnLayout {
 		var room = maxHeight - heightBesideDays + nextDaysList.spacing
 		return Math.max(1, Math.min(nextDays.length, Math.floor(room / nextDaysRowStep)))
 	}
+	// The room for the columns, taken once the layout has settled (a timer, not a binding): bound, the
+	// columns' new height changes the panel's and the list's in separate polishes, and the room in
+	// between, which resized them again (a polish loop, plasmashell at 100% CPU).
+	property real forecastRoom: Infinity
+	readonly property real forecastRoomNow: maxHeight - heightBesideDays
+	onForecastRoomNowChanged: forecastRoomTimer.restart()
+	Timer {
+		id: forecastRoomTimer
+		interval: 0
+		onTriggered: {
+			if (!(Math.abs(panel.forecastRoom - panel.forecastRoomNow) < 1)) {
+				panel.forecastRoom = panel.forecastRoomNow
+			}
+		}
+	}
 	// Where they fit, their plot shrunk to the room (their smallest height doesn't depend on it: no loop).
 	readonly property bool forecastFancy: nextDaysWanted && plasmoid.configuration.weatherForecastStyle === 'fancy'
 		&& maxHeight - heightBesideDays >= forecastColumns.minimumHeight
@@ -909,7 +924,7 @@ ColumnLayout {
 			Layout.fillWidth: true
 			days: visible ? panel.nextDays : []
 			largeIcons: panel.largeIcons
-			availableHeight: panel.maxHeight - panel.heightBesideDays
+			availableHeight: panel.forecastRoom
 		}
 		Repeater {
 			model: panel.nextDaysWanted && !panel.forecastFancy ? panel.nextDays.slice(0, panel.nextDaysShown) : []
